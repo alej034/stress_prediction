@@ -1,0 +1,33 @@
+# ============================================
+# COMANDOS PARA CONFIGURAR EL PROYECTO
+# ============================================
+
+# 1. Navegar a la carpeta del proyecto
+cd d:\Desktop\ejemplo_proyecto\Proyecto_estress
+
+# 2. Crear el entorno virtual
+python -m venv venv_estres
+
+# 3. Activar el entorno virtual
+venv_estres\Scripts\activate
+
+# 4. Instalar las dependencias
+pip install -r requirements.txt
+
+# 5. Descargar recursos de NLTK (ejecutar en Python)
+python -c "import nltk; nltk.download('stopwords'); nltk.download('punkt'); nltk.download('wordnet')"
+
+# ============================================
+# COMANDOS PARA EJECUTAR EL PROYECTO
+# ============================================
+
+# Ejecutar el notebook de entrenamiento (después de crearlo)
+# jupyter notebook train_model.ipynb
+
+# Ejecutar la aplicación Streamlit (después de crearla)
+# streamlit run app_estres.py
+
+# ============================================
+# DESACTIVAR EL ENTORNO VIRTUAL
+# ============================================
+# deactivate
