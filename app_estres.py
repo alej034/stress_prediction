@@ -174,12 +174,13 @@ def calcular_estadisticas_texto(texto):
     num_caracteres = len(texto)
     num_palabras = len(palabras)
     num_oraciones = max(1, texto.count('.') + texto.count('!') + texto.count('?'))
+    longitud_promedio_palabra = sum(len(p) for p in palabras) / num_palabras if num_palabras > 0 else 0
     
     return {
-        'caracteres': num_caracteres,
-        'palabras': num_palabras,
-        'oraciones': num_oraciones,
-        'promedio_palabras_oracion': round(num_palabras / num_oraciones, 2)
+        'num_caracteres': num_caracteres,
+        'num_palabras': num_palabras,
+        'num_oraciones': num_oraciones,
+        'longitud_promedio_palabra': round(longitud_promedio_palabra, 1)
     }
 
 def obtener_palabras_importantes(texto, top_n=10):
